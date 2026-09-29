@@ -1,0 +1,1 @@
+gcc "code.c" -I. -lsodium -o passman

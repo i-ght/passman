@@ -7,14 +7,18 @@
             "args": [
                 "-fdiagnostics-color=always",
                 "-g",
-                "${workspaceRoot}/code.c",
-                "-I${workspaceRoot}",
+                "-Wall",
+                "-Wextra",
+                "${workspaceRoot}/src/code.c",
+                "${workspaceRoot}/src/fileio.c",
+                "${workspaceRoot}/src/prompt.c",
+                "-I${workspaceRoot}/include",
                 "-lsodium",
                 "-o",
-                "passman"
+                "${workspaceRoot}/bin/passman"
             ],
             "options": {
-                "cwd": "${fileDirname}"
+                "cwd": "${workspaceRoot}"
             },
             "problemMatcher": [
                 "$gcc"

@@ -8,8 +8,8 @@
  *
  *     passman
  *     ├── Email
- *     │   ├── donenfeld.com
- *     │   └── zx2c4.com
+ *     │   ├── zzzze
+ *     │   └── zzzzezdsfszdf.com
  *     └── bank
  */
 

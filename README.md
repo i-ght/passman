@@ -8,8 +8,8 @@ $ passman
 Checking vault: OK
 passman
 ├── Email
-│   ├── donenfeld.com
-│   └── zx2c4.com
+│   ├── a@gmail.com
+│   └── b@gmail.com
 └── bank
 ```
 
